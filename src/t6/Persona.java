@@ -1,6 +1,6 @@
 package t6;
 
-public class persona {
+public class Persona {
     private int edad;
 
     public int getEdad() {

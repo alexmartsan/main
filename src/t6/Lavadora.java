@@ -1,6 +1,6 @@
 package t6;
 
-public class lavadora {
+public class Lavadora {
     private int serie;
     private String fabricante;
     private int precio;
