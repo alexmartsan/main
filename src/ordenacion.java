@@ -37,7 +37,7 @@ public class ordenacion {
             result[k++] = primero[i++];
         }
         while (j < segun) {
-            result[k++] = segundo[i++];
+            result[k++] = segundo[j++];
         }
         return result;
     }
@@ -46,5 +46,10 @@ public class ordenacion {
         int array[] = { 9, 8, 7, 6, 5, 4, 3, 2, 1 };
         int n = array.length;
         dividir(array, n);
+        for(int i = 0; i<n;i++){
+            
+            System.out.println(array[i]);
+        }
+        
     }
 }
